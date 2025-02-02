@@ -1,4 +1,4 @@
-export interface NewsItem {
+interface NewsItem {
     id: string;              // Unique news ID
     timestamp: EpochTimeStamp;    // Publication timestamp
     title: string;          // News headline
@@ -11,12 +11,4 @@ export interface NewsItem {
         source: 'local' | 'api'; // Analysis source
     };
     summary?: string;       // AI-generated summary
-    impact: {
-        marketImpact: 'high' | 'medium' | 'low';
-        priceEffect: 'positive' | 'negative' | 'neutral';
-        confidence: number;
-    };
-    categories: string[];  // e.g., ['earnings', 'merger', 'management']
-    relatedNews: string[]; // קישור לחדשות קשורות
 }
-
