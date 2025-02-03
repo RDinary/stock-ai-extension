@@ -1,4 +1,4 @@
-interface NewsItem {
+export interface NewsItem {
     id: string;              // Unique news ID
     timestamp: EpochTimeStamp;    // Publication timestamp
     title: string;          // News headline

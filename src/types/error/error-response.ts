@@ -1,9 +1,12 @@
-enum ErrorCode {
+export enum ErrorCode {
+    API_ERROR = 'API_ERROR',
     API_TIMEOUT = 'API_TIMEOUT',
     RATE_LIMIT = 'RATE_LIMIT',
     INVALID_DATA = 'INVALID_DATA',
     NETWORK_ERROR = 'NETWORK_ERROR',
-    WEBSOCKET_DISCONNECT = 'WEBSOCKET_DISCONNECT'
+    WEBSOCKET_DISCONNECT = 'WEBSOCKET_DISCONNECT',
+    INVALID_MESSAGE_TYPE = 'INVALID_MESSAGE_TYPE',
+    ProcessingError = 'ProcessingError',
 }
 
 interface ErrorResponse {
@@ -14,7 +17,7 @@ interface ErrorResponse {
     retry?: boolean;
 }
 
-interface ApiResponse<T> {
+export interface ApiResponse<T> {
     success: boolean;
     data?: T;
     error?: ErrorResponse;

@@ -1,4 +1,4 @@
-import {Stock} from '../DS/stock.ts';
+import {Stock} from '../DS/stock.js';
 import {NewsItem} from '../DS/news-item.ts';
 
 
