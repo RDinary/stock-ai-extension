@@ -1,5 +1,5 @@
 import {Stock} from '../DS/stock.js';
-import {NewsItem} from '../DS/news-item.ts';
+import {NewsItem} from '../DS/news-item';
 
 
 

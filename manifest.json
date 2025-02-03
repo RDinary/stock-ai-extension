@@ -17,13 +17,13 @@
     "action": {
       "default_popup": "popup/index.html",
       "default_icon": {
-        "16": "assets/icon16-1-116.png",
+        "16": "assets/icon16-1-16.png",
         "48": "assets/icon16-1-48.png",
         "128": "assets/icon16-1-128.png"
       }
     },
     "background": {
-      "service_worker": "background/background-manager.ts",
+      "service_worker": "src/background/background-manager.js",
       "type": "module"
     },
     "content_scripts": [
@@ -33,7 +33,7 @@
           "*://*.bloomberg.com/*",
           "*://*.reuters.com/*"
         ],
-        "js": ["content/content-script.ts"]
+        "js": ["src/content/content-script.js"]
       }
     ]
   }
