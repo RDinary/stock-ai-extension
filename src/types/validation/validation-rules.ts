@@ -1,4 +1,4 @@
-export const ValidationRules = {
+const ValidationRules = {
     ticker: /^[A-Z]{1,5}$/,
     price: {
         min: 0,
@@ -13,3 +13,5 @@ export const ValidationRules = {
         max: 1
     }
 };
+
+export default ValidationRules;

@@ -1,7 +1,8 @@
-import { ContentMessage } from '../types/API/content-message';
-import { ApiResponse, ErrorCode } from '../types/error/error-response';
-import { Stock } from '../types/DS/stock';
-import { NewsItem } from '../types/DS/news-item';
+import { ContentMessage } from '../types/API/content-message.js';
+import { ApiResponse } from '../types/error/error-response.js';
+import { ErrorCode } from '../types/error/error-response.js';
+import { Stock } from '../types/DS/stock.js';
+import { NewsItem } from '../types/DS/news-item.js';
 
 class BackgroundManager {
     private static instance: BackgroundManager;
@@ -173,3 +174,4 @@ class BackgroundManager {
 
 // Initialize background script
 const backgroundManager = BackgroundManager.getInstance();
+export default BackgroundManager;

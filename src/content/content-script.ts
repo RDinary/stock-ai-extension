@@ -1,5 +1,5 @@
-import { ValidationRules } from '../types/validation/validation-rules';
-import { ContentMessage } from '../types/API/content-message';
+import ValidationRules from '../types/validation/validation-rules.js';
+import { ContentMessage } from '../types/API/content-message.js';
 /// <reference types="chrome"/>
 
 class ContentScriptManager {
@@ -57,3 +57,4 @@ class ContentScriptManager {
 
 // Initialize content script
 const contentScript = ContentScriptManager.getInstance();
+export default contentScript;

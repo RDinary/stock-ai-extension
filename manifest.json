@@ -15,7 +15,7 @@
       "*://*.reuters.com/*"
     ],
     "action": {
-      "default_popup": "popup/index.html",
+      "default_popup": "dist/popup/index.html",
       "default_icon": {
         "16": "assets/icon16-1-16.png",
         "48": "assets/icon16-1-48.png",
@@ -23,7 +23,7 @@
       }
     },
     "background": {
-      "service_worker": "src/background/background-manager.js",
+      "service_worker": "dist/background/background-manager.js",
       "type": "module"
     },
     "content_scripts": [
@@ -33,7 +33,8 @@
           "*://*.bloomberg.com/*",
           "*://*.reuters.com/*"
         ],
-        "js": ["src/content/content-script.js"]
+        "js": ["dist/types/validation/validation-rules.js", "dist/content/content-script.js"],
+        "type": "module"
       }
     ]
   }

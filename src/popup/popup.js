@@ -1,8 +1,9 @@
+
 document.addEventListener('DOMContentLoaded', function () {
     const refreshButton = document.getElementById('refresh');
     const contentDiv = document.getElementById('content');
 
-    refreshButton.addEventListener('click', function () {
+    refreshButton?.addEventListener('click', function () {
         // Fetch and display the latest stock data
         fetchStockData();
     });
@@ -12,6 +13,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function fetchStockData() {
         // Clear existing content
+        if (!contentDiv) {
+            return;
+        }
         contentDiv.innerHTML = '';
 
         // Fetch stock data from background script
@@ -35,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 <p>Price: $${stock.price.current}</p>
                 <p>Change: ${stock.price.change} (${stock.price.changePercent}%)</p>
             `;
-            contentDiv.appendChild(stockDiv);
+            contentDiv?.appendChild(stockDiv);
         });
     }
 });
